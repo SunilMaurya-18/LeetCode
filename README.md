@@ -76,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/SunilMaurya-18/LeetCode/tree/master/0152-maximum-product-subarray) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SunilMaurya-18/LeetCode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SunilMaurya-18/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
