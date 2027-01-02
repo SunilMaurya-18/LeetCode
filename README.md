@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SunilMaurya-18/LeetCode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/SunilMaurya-18/LeetCode/tree/master/0169-majority-element) |
 | [0560-subarray-sum-equals-k](https://github.com/SunilMaurya-18/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SunilMaurya-18/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Greedy
 |  |
 | ------- |
@@ -98,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SunilMaurya-18/LeetCode/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/SunilMaurya-18/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
